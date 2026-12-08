@@ -383,11 +383,11 @@ The project is a driver-style abstraction on the Arduino framework, not a real O
 
 **Name	           USN**
 
-Vishnu S Sharma	26UG1BYCS471-T
+Vishnu S Sharma -	26UG1BYCS471-T
 
-Kunal Kundan Mhalunge	26UG1BYCS473-T
+Kunal Kundan Mhalunge -	26UG1BYCS473-T
 
-Chidananda D S	26UG1BYCS489-T
+Chidananda D S - 26UG1BYCS489-T
 
 Operating Systems (OS) mini project, Computer Science and Engineering, Academic Year 2026–27.
 ---
